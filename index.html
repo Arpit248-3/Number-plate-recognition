@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Number Plate Recognition India</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h2>Number Plate Recognition India</h2>
+        <input type="file" id="upload" accept="image/*,video/*" />
+        <button onclick="processUpload()">Process</button>
+        <div id="result">
+            <img id="croppedPlate" src="" alt="Cropped Number Plate" style="max-width:100%; display:none;" />
+            <p id="plateText"></p>
+            <p id="stateInfo"></p>
+            <p id="countryInfo"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
